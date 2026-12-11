@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI 股市看板｜Arena 分數走勢</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="error" class="error" role="alert" hidden></div>
+  <header class="topbar">
+    <h1>AI 股市看板</h1>
+    <span class="sub">以 Arena 文字排行榜（Style Control）分數當「股價」，每家公司取最高分模型</span>
+  </header>
+  <div id="ticker" class="ticker" aria-label="最新行情"></div>
+  <main class="layout">
+    <section class="chart-panel">
+      <div class="toolbar" id="ranges" role="group" aria-label="時間區間"></div>
+      <div id="chart" class="chart" role="img" aria-label="各家 AI 公司 Arena 分數走勢折線圖"></div>
+    </section>
+    <aside class="quotes" id="quotes" aria-label="報價列表"></aside>
+  </main>
+  <footer class="footer" id="footer"></footer>
+
+  <script src="lib/echarts.min.js"></script>
+  <script src="data/data.js"></script>
+  <script src="js/logic.js"></script>
+  <script src="js/ticker.js"></script>
+  <script src="js/board.js"></script>
+  <script src="js/chart.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
